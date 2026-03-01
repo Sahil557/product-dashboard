@@ -1,0 +1,241 @@
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700&display=swap');
+@import "tailwindcss";
+@variant dark (&:where(.dark, .dark *));
+
+html.light {
+  --background: #f9fafb;
+  --surface: #ffffff;
+  --primary: #000000;
+  --base: #ffffff;
+  --shell: #f3f4f6;
+  --atmosphere: #f9fafb;
+  --string: #6b7280;
+  --literal: #4b5563;
+  --edge: #eaecf0;
+  --carbon: #2D3747;
+}
+
+html.dark {
+  --background: #000000;
+  --surface: #1C2126;
+  --primary: #ffffff;
+  --base: #2A3036;
+  --shell: #343B42;
+  --atmosphere: #343B42;
+  --string: #9ca3af;
+  --literal: #9ca3af;
+  --edge: #1C2126;
+  --carbon: #ffffff;
+}
+
+@theme {
+
+  --color-black: #000000; /* black */
+  --color-white: #ffffff; /* white */
+
+  /* Purple */
+  --color-lavender: #f4eefd;  /* purple/50  */
+  --color-orchid: #e6d7fb;    /* purple/100 */
+  --color-blossom: #d2b8f7;   /* purple/200 */
+  --color-heather: #bd98f1;   /* purple/300 */
+  --color-violet: #a875eb;    /* purple/400 */
+  --color-amethyst: #753fc9;  /* purple/500 */
+  --color-iris: #6939b5;      /* purple/600 */
+  --color-royal: #5c32a0;     /* purple/700 */
+  --color-eggplant: #4e2a89;  /* purple/800 */
+  --color-plum: #3f2271;      /* purple/900 */
+  
+  /* Green */
+  --color-mint: #e6f9ef;      /* green/50  */
+  --color-fresh: #c4f3dc;     /* green/100 */
+  --color-spring: #92e9be;    /* green/200 */
+  --color-meadow: #5fdea0;    /* green/300 */
+  --color-sprout: #31ce75;    /* green/400 (base) */
+  --color-emerald: #29b968;   /* green/500 */
+  --color-jade: #22a55b;      /* green/600 */
+  --color-forest: #1b8f4d;    /* green/700 */
+  --color-pine: #15783f;      /* green/800 */
+  --color-evergreen: #0f5f32; /* green/900 */
+
+  /* Blue */
+  --color-ice: #e8faff;       /* cyan/50  */
+  --color-sky: #c8f3ff;       /* cyan/100 */
+  --color-arctic: #98e9ff;    /* cyan/200 */
+  --color-surf: #67ddff;      /* cyan/300 */
+  --color-cyan: #10c4ef;      /* cyan/400 (base) */
+  --color-wave: #0eafd4;      /* cyan/500 */
+  --color-teal: #0c99b9;      /* cyan/600 */
+  --color-ocean: #0a829d;     /* cyan/700 */
+  --color-deepsea: #076a80;   /* cyan/800 */
+  --color-trench: #055260;     /* cyan/900 */
+
+  /* Pink */
+  --color-petal: #fdeafa;     /* pink/50  */
+  --color-fluff: #fbd2f3;     /* pink/100 */
+  --color-daisy: #f7a8e7;     /* pink/200 */
+  --color-rosebud: #f27bd8;   /* pink/300 */
+  --color-fuchsia: #db24b5;   /* pink/400 (base) */
+  --color-magenta: #c11fa0;   /* pink/500 */
+  --color-velvet: #a81a8b;    /* pink/600 */
+  --color-mulberry: #8c1575;  /* pink/700 */
+  --color-berry: #70105e;     /* pink/800 */
+  --color-plumwine: #560c48;  /* pink/900 */
+
+  /* Orange */
+  --color-honeyamber: #fff8e6;     /* amber/50  */
+  --color-dandelionamber: #ffeebc; /* amber/100 */
+  --color-marigoldamber: #ffdf82;  /* amber/200 */
+  --color-sunsetamber: #ffcc47;    /* amber/300 */
+  --color-amber: #f8aa07;      /* amber/400 (base) */
+  --color-goldamber: #dc9606;      /* amber/500 */
+  --color-saffron: #bf8205;        /* amber/600 */
+  --color-tiger: #a36e04;          /* amber/700 */
+  --color-rust: #865903;           /* amber/800 */
+  --color-ember: #694602;          /* amber/900 */
+
+  /* Red */
+  --color-blush: #ffeaf0;     /* red/50  */
+  --color-rosewater: #ffd1df; /* red/100 */
+  --color-coral: #ffa3bf;     /* red/200 */
+  --color-pinkflame: #ff709a; /* red/300 */
+  --color-rose: #e6195b;      /* red/400 (base) */
+  --color-crimson: #c7164f;   /* red/500 */
+  --color-ruby: #a61343;      /* red/600 */
+  --color-garnet: #871037;    /* red/700 */
+  --color-merlot: #6a0d2c;      /* red/800 */
+  --color-blood: #510a22;     /* red/900 */
+
+  /* Brown */
+  --color-sand: #faece9;      /* brown/50  */
+  --color-clay: #f2d2cc;      /* brown/100 */
+  --color-biscuit: #e4b0a6;   /* brown/200 */
+  --color-ginger: #d28b7c;    /* brown/300 */
+  --color-wood: #bb5444;      /* brown/400 (base) */
+  --color-brick: #a64b3d;     /* brown/500 */
+  --color-rustic: #8f4236;    /* brown/600 */
+  --color-mocha: #77382f;     /* brown/700 */
+  --color-cocoa: #5f2e27;     /* brown/800 */
+  --color-espresso: #48241f;  /* brown/900 */
+
+  /* Gray */
+  --color-cloud: #f9fafb;     /* gray/50  */
+  --color-mist: #f3f4f6;      /* gray/100 */
+  --color-fog: #eaecf0;       /* gray/200 */
+  --color-silver: #d1d5db;    /* gray/300 */
+  --color-smoke: #9ca3af;     /* gray/400 */
+  --color-stone: #6b7280;     /* gray/500 */
+  --color-slate: #4b5563;     /* gray/600 */
+  --color-graphite: #2d3747;  /* gray/700 */
+  --color-ink: #151f2d;       /* gray/800 */
+  --color-abyss: #000413;     /* gray/900 */
+
+  /* Status */
+  --color-highlight: #ffcc00; /* Status/highlight */
+  --color-success: #4aa564;   /* Status/success */
+  --color-warning: #ffa500;   /* Status/Warning */
+  --color-alert: #c62828;     /* Status/alert */
+  
+  /* Link */
+  --color-link: #0000EE;      /* Link */
+}
+
+
+/* AMETHYST THEME */
+html[data-theme="amethyst"] {
+  --foreground: var(--color-amethyst);
+  --wait: var(--color-eggplant);
+  --ringlet: var(--color-orchid);
+  --backdrop: var(--color-lavender);
+  --involved: var(--color-violet);
+  --boundary: var(--color-blossom);
+}
+
+/* SPROUT THEME */
+html[data-theme="sprout"] {
+  --foreground: var(--color-sprout);
+  --wait: var(--color-pine);
+  --ringlet: var(--color-fresh);
+  --backdrop: var(--color-mint);
+  --involved: var(--color-meadow);
+  --boundary: var(--color-spring);
+}
+
+/* CYAN THEME */
+html[data-theme="cyan"] {
+  --foreground: var(--color-cyan);
+  --wait: var(--color-deepsea);
+  --ringlet: var(--color-sky);
+  --backdrop: var(--color-ice);
+  --involved: var(--color-surf);
+  --boundary: var(--color-arctic);
+}
+
+/* FUCHSIA THEME */
+html[data-theme="fuchsia"] {
+  --foreground: var(--color-fuchsia);
+  --wait: var(--color-berry);
+  --ringlet: var(--color-fluff);
+  --backdrop: var(--color-petal);
+  --involved: var(--color-rosebud);
+  --boundary: var(--color-daisy);
+}
+
+/* AMBER THEME */
+html[data-theme="amber"] {
+  --foreground: var(--color-amber);
+  --wait: var(--color-rust);
+  --ringlet: var(--color-dandelionamber);
+  --backdrop: var(--color-honeyamber);
+  --involved: var(--color-sunsetamber);
+  --boundary: var(--color-marigoldamber);
+}
+
+/* ROSE THEME */
+html[data-theme="rose"] {
+  --foreground: var(--color-rose);
+  --wait: var(--color-merlot);
+  --ringlet: var(--color-rosewater);
+  --backdrop: var(--color-blush);
+  --involved: var(--color-pinkflame);
+  --boundary: var(--color-coral);
+}
+
+/* CHARCOAL THEME */
+/* html[data-theme="charcoal"] {
+  --foreground: var(--color-charcoal);
+  --wait: var(--color-ink);
+} */
+
+html[data-theme="wood"] {
+  --foreground: var(--color-wood);
+  --wait: var(--color-cocoa);
+  --ringlet: var(--color-clay);
+  --backdrop: var(--color-sand);
+  --involved: var(--color-ginger);
+  --boundary: var(--color-biscuit);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-primary: var(--primary);
+  --color-boundary: var(--boundary);
+  --color-backdrop: var(--backdrop);
+  --color-string: var(--string);
+  --color-wait: var(--wait);
+  --color-ringlet: var(--ringlet);
+  --color-involved: var(--involved);
+  --color-base: var(--base);
+  --color-shell: var(--shell);
+  --color-atmosphere: var(--atmosphere);
+  --color-literal: var(--literal);
+  --color-edge: var(--edge);
+  --color-carbon: var(--carbon);
+}
+
+body {
+  font-family: 'Satoshi', sans-serif;
+  background: var(--background);
+  color: var(--foreground);
+}
